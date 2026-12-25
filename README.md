@@ -3,6 +3,12 @@
 
 A Python-based AI voice assistant developed incrementally over three weeks, capable of recognizing voice commands, answering questions and controlling computer applications.
 
+## Project Notebooks
+
+- [Week 1 – Voice Assistant Fundamentals](./JARVIS_Week1.ipynb)
+- [Week 2 – AI and Groq API Integration](./JARVIS_Week2.ipynb)
+- [Week 3 – Voice-Controlled Computer Automation](./JARVIS_Week3.ipynb)
+
 ## Features
 
 - Wake-word detection using "Hey JARVIS"
